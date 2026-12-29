@@ -1,0 +1,104 @@
+{
+  "synthetic": true,
+  "brand": "Juniper Notebook Studio",
+  "ads": {
+    "binding": "Pick a binding for your field notebook.",
+    "paper": "Choose the paper for your next sketch."
+  },
+  "cases": [
+    {
+      "id": "compare",
+      "question": "Where should we spend the print campaign budget? Propose a headline A/B test at $6 per arm.",
+      "budget": 100,
+      "cap": 85,
+      "limit": 10,
+      "ads": [
+        [
+          "binding",
+          380,
+          30,
+          9,
+          90,
+          80
+        ],
+        [
+          "paper",
+          190,
+          48,
+          6,
+          100,
+          55
+        ]
+      ]
+    },
+    {
+      "id": "pending",
+      "question": "Which ad should we fund for the spring catalog?",
+      "budget": 70,
+      "cap": 70,
+      "limit": 10,
+      "ads": [
+        [
+          "paper",
+          220,
+          42,
+          null,
+          80,
+          70
+        ]
+      ]
+    },
+    {
+      "id": "margin",
+      "question": "Allocate the budget to maximize net contribution on shipped notebooks.",
+      "budget": 90,
+      "cap": 90,
+      "limit": 10,
+      "unit": 6,
+      "incentive": 1,
+      "ads": [
+        [
+          "binding",
+          320,
+          18,
+          7,
+          100,
+          90
+        ],
+        [
+          "paper",
+          185,
+          38,
+          12,
+          100,
+          90
+        ]
+      ]
+    },
+    {
+      "id": "limited",
+      "question": "Where should we allocate the summer budget?",
+      "budget": 80,
+      "cap": 80,
+      "limit": 10,
+      "ads": [
+        [
+          "binding",
+          260,
+          28,
+          3,
+          100,
+          35
+        ],
+        [
+          "paper",
+          280,
+          35,
+          11,
+          100,
+          80
+        ]
+      ]
+    }
+  ]
+}

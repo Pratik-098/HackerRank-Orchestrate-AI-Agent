@@ -1,0 +1,25 @@
+{
+  "data": "synthetic",
+  "mode": "hand-authored labels",
+  "model_usage": {
+    "calls": 0,
+    "cached": 0,
+    "failed": 0,
+    "fixture_steps": 8
+  },
+  "checks": {
+    "eligible": 4,
+    "spend": 2,
+    "hold": 2,
+    "placements": 3,
+    "citations": 46,
+    "allocated_cents": 12000,
+    "unused_cents": 22000,
+    "metrics": 7,
+    "forecasts": 3,
+    "settled": 3,
+    "creative": 3,
+    "analyzed": 1,
+    "requires evidence": 1
+  }
+}
